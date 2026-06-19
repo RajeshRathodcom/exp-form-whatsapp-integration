@@ -1,0 +1,775 @@
+/**
+ * Premium Admin CSS for EXP Form WhatsApp Integration.
+ */
+
+:root {
+	--bg-deep: #0b0f19;
+	--bg-card: rgba(22, 28, 45, 0.75);
+	--bg-sidebar: rgba(15, 23, 42, 0.9);
+	--border-glass: rgba(255, 255, 255, 0.06);
+	--border-focus: hsl(245, 82%, 67%);
+	--text-primary: #f8fafc;
+	--text-secondary: #94a3b8;
+	--accent-color: hsl(245, 82%, 67%);
+	--accent-hover: hsl(245, 82%, 73%);
+	--success-color: hsl(145, 80%, 45%);
+	--success-bg: rgba(16, 185, 129, 0.15);
+	--danger-color: hsl(350, 85%, 60%);
+	--danger-bg: rgba(239, 68, 68, 0.15);
+	--warning-color: hsl(35, 95%, 55%);
+	--warning-bg: rgba(245, 158, 11, 0.15);
+	--info-color: hsl(190, 90%, 50%);
+	--info-bg: rgba(6, 182, 212, 0.15);
+	--shadow-premium: 0 10px 30px -10px rgba(0, 0, 0, 0.5);
+	--font-stack: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+}
+
+/* Page Wrap Override */
+.exp-whatsapp-wrap {
+	margin: 20px 20px 0 0 !important;
+	font-family: var(--font-stack);
+	color: var(--text-primary);
+}
+
+/* Header Banner */
+.exp-header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	background: linear-gradient(135deg, #1e1b4b 0%, #0f172a 100%);
+	border: 1px solid var(--border-glass);
+	padding: 24px 30px;
+	border-radius: 16px;
+	margin-bottom: 24px;
+	box-shadow: var(--shadow-premium);
+	backdrop-filter: blur(8px);
+}
+.exp-header h1 {
+	color: var(--text-primary) !important;
+	font-size: 28px !important;
+	font-weight: 700 !important;
+	margin: 0 0 6px 0 !important;
+	padding: 0 !important;
+}
+.exp-subtitle {
+	color: var(--text-secondary);
+	font-size: 14px;
+	margin: 0;
+}
+.exp-badge-indicator {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	padding: 8px 16px;
+	border-radius: 30px;
+	font-size: 13px;
+	font-weight: 600;
+	letter-spacing: 0.5px;
+	text-transform: uppercase;
+	border: 1px solid rgba(255, 255, 255, 0.1);
+}
+.exp-badge-indicator.active {
+	background: var(--success-bg);
+	color: var(--success-color);
+	border-color: rgba(16, 185, 129, 0.3);
+}
+.exp-badge-indicator.inactive {
+	background: var(--danger-bg);
+	color: var(--danger-color);
+	border-color: rgba(239, 68, 68, 0.3);
+}
+.exp-badge-indicator .dot {
+	width: 8px;
+	height: 8px;
+	border-radius: 50%;
+	background: currentColor;
+	box-shadow: 0 0 8px currentColor;
+}
+
+/* Main Dashboard Layout */
+.exp-dashboard-container {
+	display: flex;
+	gap: 24px;
+	align-items: flex-start;
+}
+
+/* Sidebar Navigation */
+.exp-tabs-nav {
+	width: 250px;
+	flex-shrink: 0;
+	background: var(--bg-sidebar);
+	border: 1px solid var(--border-glass);
+	border-radius: 16px;
+	padding: 20px 10px;
+	box-shadow: var(--shadow-premium);
+	backdrop-filter: blur(10px);
+}
+.exp-tabs-nav ul {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+.exp-tabs-nav li {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	padding: 14px 18px;
+	color: var(--text-secondary);
+	font-size: 14px;
+	font-weight: 600;
+	border-radius: 12px;
+	cursor: pointer;
+	margin-bottom: 8px;
+	transition: all 0.25s ease;
+}
+.exp-tabs-nav li:hover {
+	background: rgba(255, 255, 255, 0.03);
+	color: var(--text-primary);
+}
+.exp-tabs-nav li.active {
+	background: var(--accent-color);
+	color: var(--text-primary);
+	box-shadow: 0 4px 14px 0 rgba(99, 102, 241, 0.3);
+}
+.exp-tabs-nav li .dashicons {
+	font-size: 18px;
+	width: 18px;
+	height: 18px;
+}
+.exp-nav-footer {
+	margin-top: 30px;
+	padding: 0 18px;
+	border-top: 1px solid var(--border-glass);
+	padding-top: 15px;
+	font-size: 12px;
+	color: rgba(255, 255, 255, 0.2);
+}
+
+/* Forms Settings */
+.exp-settings-form {
+	flex-grow: 1;
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+}
+
+/* Cards */
+.exp-card {
+	background: var(--bg-card);
+	border: 1px solid var(--border-glass);
+	border-radius: 16px;
+	padding: 30px;
+	box-shadow: var(--shadow-premium);
+	backdrop-filter: blur(12px);
+}
+.exp-card h2 {
+	color: var(--text-primary) !important;
+	font-size: 20px !important;
+	font-weight: 600 !important;
+	margin: 0 0 6px 0 !important;
+}
+.exp-card-desc {
+	color: var(--text-secondary);
+	font-size: 13px;
+	margin: 0 0 24px 0;
+	border-bottom: 1px solid var(--border-glass);
+	padding-bottom: 15px;
+}
+
+/* Tab Box Control */
+.exp-tab-content {
+	display: none;
+}
+.exp-tab-content.active {
+	display: block;
+	animation: expFadeIn 0.35s ease;
+}
+
+@keyframes expFadeIn {
+	from { opacity: 0; transform: translateY(8px); }
+	to { opacity: 1; transform: translateY(0); }
+}
+
+/* Form Groups */
+.exp-form-group {
+	margin-bottom: 24px;
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+}
+.exp-form-group:last-child {
+	margin-bottom: 0;
+}
+.exp-form-group label {
+	font-weight: 600;
+	font-size: 14px;
+	color: var(--text-primary);
+}
+.exp-label-title {
+	display: block;
+	font-size: 14px;
+	font-weight: 600;
+	color: var(--text-primary);
+}
+.exp-label-desc {
+	display: block;
+	font-size: 12px;
+	font-weight: 400;
+	color: var(--text-secondary);
+	margin-top: 2px;
+}
+
+/* Input Fields Styling */
+.exp-settings-form input[type="text"],
+.exp-settings-form input[type="password"],
+.exp-settings-form select,
+.exp-settings-form textarea {
+	background: rgba(15, 23, 42, 0.6) !important;
+	border: 1px solid rgba(255, 255, 255, 0.1) !important;
+	border-radius: 10px !important;
+	color: var(--text-primary) !important;
+	padding: 10px 14px !important;
+	font-size: 14px !important;
+	line-height: 1.5 !important;
+	transition: all 0.25s ease !important;
+	box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.3) !important;
+}
+.exp-settings-form input[type="text"]:focus,
+.exp-settings-form input[type="password"]:focus,
+.exp-settings-form select:focus,
+.exp-settings-form textarea:focus {
+	border-color: var(--border-focus) !important;
+	box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2), inset 0 2px 4px rgba(0,0,0,0.3) !important;
+	outline: none !important;
+}
+.exp-settings-form input::placeholder {
+	color: rgba(255, 255, 255, 0.25) !important;
+}
+
+/* Toggle Switch */
+.exp-toggle-label {
+	display: flex !important;
+	flex-direction: column !important;
+}
+.exp-toggle-switch {
+	position: relative;
+	display: inline-block;
+	width: 54px;
+	height: 28px;
+	margin-top: 4px;
+}
+.exp-toggle-switch input {
+	opacity: 0;
+	width: 0;
+	height: 0;
+}
+.exp-slider {
+	position: absolute;
+	cursor: pointer;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	background-color: rgba(255, 255, 255, 0.1);
+	transition: .3s cubic-bezier(0.4, 0, 0.2, 1);
+	border-radius: 34px;
+	border: 1px solid rgba(255, 255, 255, 0.05);
+}
+.exp-slider:before {
+	position: absolute;
+	content: "";
+	height: 20px;
+	width: 20px;
+	left: 3px;
+	bottom: 3px;
+	background-color: #f8fafc;
+	transition: .3s cubic-bezier(0.4, 0, 0.2, 1);
+	border-radius: 50%;
+	box-shadow: 0 2px 4px rgba(0,0,0,0.3);
+}
+.exp-toggle-switch input:checked + .exp-slider {
+	background-color: var(--success-color);
+	box-shadow: 0 0 10px rgba(16, 185, 129, 0.2);
+}
+.exp-toggle-switch input:checked + .exp-slider:before {
+	transform: translateX(26px);
+}
+
+/* Form Specific Rows */
+.exp-forms-list {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+}
+.exp-form-row {
+	border: 1px solid var(--border-glass);
+	border-radius: 12px;
+	background: rgba(255, 255, 255, 0.015);
+	overflow: hidden;
+	transition: all 0.25s ease;
+}
+.exp-form-row:hover {
+	border-color: rgba(255, 255, 255, 0.12);
+	background: rgba(255, 255, 255, 0.025);
+}
+.exp-form-row-header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 16px 20px;
+	cursor: pointer;
+}
+.exp-form-info {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+}
+.exp-form-title {
+	font-size: 15px;
+	font-weight: 600;
+}
+.exp-form-id {
+	color: var(--text-secondary);
+	font-size: 12px;
+}
+.exp-form-actions {
+	display: flex;
+	align-items: center;
+	gap: 15px;
+}
+.exp-override-indicator {
+	font-size: 11px;
+	font-weight: 600;
+	padding: 4px 10px;
+	border-radius: 30px;
+	letter-spacing: 0.3px;
+	text-transform: uppercase;
+	border: 1px solid rgba(255, 255, 255, 0.08);
+}
+.exp-override-indicator.inherit {
+	color: var(--text-secondary);
+	background: rgba(255,255,255,0.05);
+}
+.exp-override-indicator.custom {
+	color: var(--info-color);
+	background: var(--info-bg);
+	border-color: rgba(6, 182, 212, 0.25);
+}
+.exp-override-indicator.disabled {
+	color: var(--danger-color);
+	background: var(--danger-bg);
+	border-color: rgba(239, 68, 68, 0.25);
+}
+.exp-btn-toggle-row {
+	background: none !important;
+	border: none !important;
+	color: var(--text-secondary) !important;
+	cursor: pointer;
+	padding: 0 !important;
+	transition: transform 0.25s ease !important;
+}
+.exp-form-row.open .exp-btn-toggle-row {
+	transform: rotate(180deg);
+	color: var(--text-primary) !important;
+}
+.exp-form-row-body {
+	display: none;
+	padding: 20px;
+	border-top: 1px solid var(--border-glass);
+	background: rgba(0, 0, 0, 0.2);
+}
+.exp-form-row.open .exp-form-row-body {
+	display: block;
+}
+
+/* Badges for Form Providers */
+.exp-badge-provider {
+	font-size: 10px;
+	font-weight: 700;
+	padding: 3px 8px;
+	border-radius: 4px;
+	text-transform: uppercase;
+	letter-spacing: 0.5px;
+	color: #fff;
+}
+.exp-badge-provider.forminator { background: #3b82f6; }
+.exp-badge-provider.cf7 { background: #0ea5e9; }
+.exp-badge-provider.wpforms { background: #ea580c; }
+.exp-badge-provider.gravityforms { background: #8b5cf6; }
+.exp-badge-provider.elementor { background: #ec4899; }
+
+/* Grid Layouts */
+.exp-grid-2 {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 20px;
+}
+
+/* Notices */
+.exp-notice {
+	border: 1px solid transparent;
+	padding: 15px 20px;
+	border-radius: 12px;
+	margin-bottom: 24px;
+	font-size: 14px;
+	font-weight: 500;
+}
+.exp-notice-success {
+	background: var(--success-bg);
+	border-color: rgba(16, 185, 129, 0.25);
+	color: var(--success-color);
+}
+.exp-notice-info {
+	background: var(--info-bg);
+	border-color: rgba(6, 182, 212, 0.25);
+	color: var(--info-color);
+}
+.exp-info-card {
+	background: rgba(6, 182, 212, 0.03) !important;
+	border-color: rgba(6, 182, 212, 0.15) !important;
+}
+.exp-info-card h3 {
+	margin: 0 0 10px 0 !important;
+	color: var(--info-color) !important;
+	font-size: 16px !important;
+	display: flex;
+	align-items: center;
+	gap: 8px;
+}
+.exp-info-card p {
+	margin: 0;
+	font-size: 13px;
+	line-height: 1.6;
+	color: var(--text-secondary);
+}
+
+/* Gateway Panels */
+.exp-gateway-settings {
+	display: none;
+	margin-top: 30px;
+	animation: expFadeIn 0.35s ease;
+}
+.exp-gateway-settings.active {
+	display: block;
+}
+.exp-gateway-settings h3 {
+	color: var(--text-primary) !important;
+	font-size: 16px !important;
+	margin: 0 0 10px 0 !important;
+}
+.exp-gateway-settings hr {
+	border: none;
+	border-top: 1px solid var(--border-glass);
+	margin-bottom: 24px;
+}
+
+/* Table Design for Logs */
+.exp-card-header-flex {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	border-bottom: 1px solid var(--border-glass);
+	padding-bottom: 15px;
+	margin-bottom: 24px;
+}
+.exp-card-header-flex h2 {
+	margin-bottom: 0 !important;
+}
+.exp-card-header-flex .exp-card-desc {
+	border-bottom: none;
+	padding-bottom: 0;
+	margin-bottom: 0;
+}
+.exp-logs-table {
+	width: 100%;
+	border-collapse: collapse;
+	font-size: 13px;
+	text-align: left;
+}
+.exp-logs-table th {
+	border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+	padding: 12px 15px;
+	color: var(--text-secondary);
+	font-weight: 600;
+}
+.exp-logs-table td {
+	border-bottom: 1px solid var(--border-glass);
+	padding: 16px 15px;
+	color: var(--text-primary);
+	vertical-align: middle;
+}
+.exp-log-form-name {
+	font-weight: 600;
+	margin-bottom: 4px;
+}
+
+/* Logs Badges */
+.exp-badge-method {
+	font-size: 11px;
+	font-weight: 600;
+	padding: 3px 8px;
+	border-radius: 4px;
+}
+.exp-badge-method.redirect {
+	background: rgba(245, 158, 11, 0.15);
+	color: var(--warning-color);
+}
+.exp-badge-method.api {
+	background: rgba(99, 102, 241, 0.15);
+	color: var(--accent-color);
+}
+
+.exp-status-pill {
+	display: inline-block;
+	font-size: 11px;
+	font-weight: 600;
+	padding: 4px 10px;
+	border-radius: 30px;
+	text-align: center;
+}
+.exp-status-pill.success {
+	background: var(--success-bg);
+	color: var(--success-color);
+}
+.exp-status-pill.redirected {
+	background: var(--warning-bg);
+	color: var(--warning-color);
+}
+.exp-status-pill.failed {
+	background: var(--danger-bg);
+	color: var(--danger-color);
+}
+
+/* Form Action Buttons */
+.exp-btn-danger {
+	background: rgba(239, 68, 68, 0.15) !important;
+	color: var(--danger-color) !important;
+	border: 1px solid rgba(239, 68, 68, 0.3) !important;
+	border-radius: 8px !important;
+	padding: 8px 16px !important;
+	cursor: pointer;
+	font-weight: 600;
+	transition: all 0.2s ease;
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+}
+.exp-btn-danger:hover {
+	background: rgba(239, 68, 68, 0.25) !important;
+}
+
+.exp-btn-view-log-details {
+	background: rgba(255,255,255,0.05) !important;
+	border: 1px solid rgba(255,255,255,0.08) !important;
+	color: var(--text-primary) !important;
+	padding: 6px 10px !important;
+	border-radius: 6px !important;
+	cursor: pointer;
+	transition: all 0.2s ease;
+}
+.exp-btn-view-log-details:hover {
+	background: rgba(255,255,255,0.12) !important;
+	border-color: rgba(255,255,255,0.2) !important;
+}
+
+.exp-empty-logs {
+	text-align: center;
+	padding: 50px 20px;
+	color: var(--text-secondary);
+}
+.exp-empty-logs .dashicons {
+	font-size: 48px;
+	width: 48px;
+	height: 48px;
+	margin-bottom: 15px;
+	opacity: 0.3;
+}
+.exp-empty-logs p {
+	font-size: 14px;
+	margin: 0;
+}
+
+/* Pagination */
+.exp-pagination {
+	margin-top: 24px;
+	display: flex;
+	justify-content: center;
+}
+.exp-pagination .page-numbers {
+	display: inline-block;
+	background: rgba(255, 255, 255, 0.05);
+	border: 1px solid var(--border-glass);
+	color: var(--text-primary);
+	padding: 6px 12px;
+	margin: 0 4px;
+	border-radius: 6px;
+	text-decoration: none;
+	font-weight: 600;
+	transition: all 0.2s ease;
+}
+.exp-pagination .page-numbers:hover,
+.exp-pagination .page-numbers.current {
+	background: var(--accent-color);
+	border-color: var(--accent-color);
+	box-shadow: 0 4px 10px rgba(99, 102, 241, 0.3);
+}
+
+/* Footer Submit Button Section */
+.exp-form-footer {
+	position: sticky;
+	bottom: 0;
+	background: rgba(15, 23, 42, 0.85);
+	backdrop-filter: blur(10px);
+	border-top: 1px solid var(--border-glass);
+	padding: 16px 30px;
+	border-radius: 0 0 16px 16px;
+	margin-top: 10px;
+	display: flex;
+	justify-content: flex-end;
+	box-shadow: 0 -10px 30px rgba(0,0,0,0.3);
+	z-index: 10;
+}
+.exp-submit-btn {
+	background: var(--accent-color) !important;
+	border: none !important;
+	color: #fff !important;
+	border-radius: 10px !important;
+	font-weight: 600 !important;
+	cursor: pointer !important;
+	display: inline-flex !important;
+	align-items: center !important;
+	gap: 8px !important;
+	transition: all 0.25s ease !important;
+	box-shadow: 0 4px 14px rgba(99, 102, 241, 0.3) !important;
+}
+.exp-submit-btn:hover {
+	background: var(--accent-hover) !important;
+	transform: translateY(-1px) !important;
+	box-shadow: 0 6px 20px rgba(99, 102, 241, 0.4) !important;
+}
+
+/* Details Modal Overlay styling */
+.exp-modal-overlay {
+	display: none;
+	position: fixed;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	background: rgba(0, 0, 0, 0.8);
+	backdrop-filter: blur(5px);
+	z-index: 99999;
+	justify-content: center;
+	align-items: center;
+	padding: 20px;
+}
+.exp-modal-overlay.open {
+	display: flex;
+	animation: expFadeIn 0.25s ease;
+}
+.exp-modal-card {
+	background: #111827;
+	border: 1px solid rgba(255, 255, 255, 0.1);
+	border-radius: 16px;
+	width: 100%;
+	max-width: 650px;
+	max-height: 90vh;
+	overflow-y: auto;
+	box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+	display: flex;
+	flex-direction: column;
+}
+.exp-modal-header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 16px 24px;
+	border-bottom: 1px solid var(--border-glass);
+}
+.exp-modal-header h3 {
+	margin: 0 !important;
+	color: var(--text-primary) !important;
+	font-size: 16px !important;
+}
+.exp-close-modal-btn {
+	background: none !important;
+	border: none !important;
+	color: var(--text-secondary) !important;
+	font-size: 24px !important;
+	cursor: pointer !important;
+	line-height: 1 !important;
+}
+.exp-close-modal-btn:hover {
+	color: var(--text-primary) !important;
+}
+.exp-modal-body {
+	padding: 24px;
+	overflow-y: auto;
+}
+
+/* Modal Internal Sections */
+.exp-log-meta-grid {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 12px 20px;
+	background: rgba(255,255,255,0.02);
+	padding: 15px;
+	border-radius: 10px;
+	border: 1px solid var(--border-glass);
+	font-size: 13px;
+	margin-bottom: 20px;
+}
+.exp-log-meta-grid strong {
+	color: var(--text-secondary);
+}
+.exp-log-error-box {
+	background: var(--danger-bg);
+	border: 1px solid rgba(239,68,68,0.2);
+	color: var(--danger-color);
+	padding: 15px;
+	border-radius: 10px;
+	font-size: 13px;
+	margin-bottom: 20px;
+}
+.exp-log-error-box pre {
+	margin: 5px 0 0 0;
+	background: rgba(0,0,0,0.3);
+	padding: 10px;
+	border-radius: 6px;
+	overflow-x: auto;
+	color: var(--danger-color);
+}
+.exp-log-data-section {
+	margin-top: 20px;
+}
+.exp-log-data-section h4 {
+	font-size: 14px !important;
+	margin: 0 0 8px 0 !important;
+	color: var(--text-secondary) !important;
+}
+.exp-msg-box,
+.exp-json-box {
+	background: #090d16 !important;
+	border: 1px solid rgba(255,255,255,0.08) !important;
+	border-radius: 8px !important;
+	padding: 14px !important;
+	color: #38bdf8 !important;
+	font-family: monospace !important;
+	font-size: 12px !important;
+	overflow-x: auto !important;
+	margin: 0 !important;
+	white-space: pre-wrap !important;
+}
+.exp-json-box {
+	color: #34d399 !important;
+}
+
+/* Responsive tweaks */
+@media (max-width: 900px) {
+	.exp-dashboard-container {
+		flex-direction: column;
+	}
+	.exp-tabs-nav {
+		width: 100%;
+	}
+}
